@@ -51,7 +51,7 @@
     "onLanguage:typescriptreact"
   ],
   "engines": {
-    "vscode": "^1.110.0"
+    "vscode": "^1.107.0"
   },
   "icon": "images/icon.png",
   "galleryBanner": {
@@ -80,7 +80,7 @@
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
     "@types/babel__core": "^7.20.5",
-    "@types/vscode": "^1.110.0",
+    "@types/vscode": "^1.107.0",
     "@typescript-eslint/eslint-plugin": "^8.57.1",
     "@typescript-eslint/parser": "^8.57.1",
     "esbuild": "^0.27.4",
