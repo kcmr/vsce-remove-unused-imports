@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/kcmr/vsce-remove-unused-imports/compare/v1.4.0...v1.4.1) (2026-12-22)
+
+### Bug Fixes
+
+- lower vscode engine to ^1.107.0 for Antigravity compatibility ([3caecd9](https://github.com/kcmr/vsce-remove-unused-imports/commit/3caecd95cc0e079d93826a2da6e276f8553882b8))
+
 # [1.4.0](https://github.com/kcmr/vsce-remove-unused-imports/compare/v1.3.1...v1.4.0) (2026-03-20)
 
 ### Bug Fixes
